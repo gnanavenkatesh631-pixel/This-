@@ -1,0 +1,6 @@
+{
+  "name": "The Tshirt Treasure",
+  "description": "Luxury minimalist T-shirt fashion eCommerce app with storefront, cart, checkout, order tracking, and role-protected admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
